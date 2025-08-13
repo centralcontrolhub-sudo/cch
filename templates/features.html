@@ -1,0 +1,197 @@
+{% extends "base.html" %}}
+{% load static %}
+
+
+
+{% block header %}
+
+<div class="hero">
+    <div class="px-4 py-5 my-5 text-center"> 
+        <h1 class="display-5 fw-bold text-body-emphasis">Powerful Features to Supercharge Your Workflow</h1>
+        <div class="col-lg-6 mx-auto">
+            <p class="lead mb-4">Connect, automate, and get AI-powered insights — all in one place.</p>
+
+    </div>
+</div>
+
+
+
+
+<div class="features-grid">
+    <div class="container px-4 py-5" id="icon-grid">
+        <h2 class="pb-2 border-bottom">FEATURE SECTIONS</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-5">
+            <div class="col d-flex align-items-start"> <svg class="bi text-body-secondary flex-shrink-0 me-3"
+                    width="1.75em" height="1.75em" aria-hidden="true">
+                    <use xlink:href="#bootstrap"></use>
+                </svg>
+                <div>
+                    <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Unified Dashboard </h3>
+                    <p>Access all your connected platforms from a single, easy-to-use interface with real-time updates.</p>
+                </div>
+            </div>
+            <div class="col d-flex align-items-start"> <svg class="bi text-body-secondary flex-shrink-0 me-3"
+                    width="1.75em" height="1.75em" aria-hidden="true">
+                    <use xlink:href="#cpu-fill"></use>
+                </svg>
+                <div>
+                    <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Smart Automations </h3>
+                    <p>Build custom "If This → Then That" workflows with no coding.</p>
+                </div>
+            </div>
+            <div class="col d-flex align-items-start"> <svg class="bi text-body-secondary flex-shrink-0 me-3"
+                    width="1.75em" height="1.75em" aria-hidden="true">
+                    <use xlink:href="#calendar3"></use>
+                </svg>
+                <div>
+                    <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">AI Insights  </h3>
+                    <p>Get intelligent suggestions and summaries from your connected data sources.</p>
+                </div>
+            </div>
+            <div class="col d-flex align-items-start"> <svg class="bi text-body-secondary flex-shrink-0 me-3"
+                    width="1.75em" height="1.75em" aria-hidden="true">
+                    <use xlink:href="#home"></use>
+                </svg>
+                <div>
+                    <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Secure Connections </h3>
+                    <p>End-to-end encryption and secure token management for all integrations.   </p>
+                </div>
+            </div>
+            <div class="col d-flex align-items-start"> <svg class="bi text-body-secondary flex-shrink-0 me-3"
+                    width="1.75em" height="1.75em" aria-hidden="true">
+                    <use xlink:href="#speedometer2"></use>
+                </svg>
+                <div>
+                    <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Cross-Platform Search </h3>
+                    <p>Search across all integrated tools with one click. </p>
+                </div>
+            </div>
+            <div class="col d-flex align-items-start"> <svg class="bi text-body-secondary flex-shrink-0 me-3"
+                    width="1.75em" height="1.75em" aria-hidden="true">
+                    <use xlink:href="#toggles2"></use>
+                </svg>
+                <div>
+                    <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Analytics Dashboard</h3>
+                    <p>Track automation performance, platform usage, and time saved. </p>
+                </div>
+            </div>
+            <div class="col d-flex align-items-start"> <svg class="bi text-body-secondary flex-shrink-0 me-3"
+                    width="1.75em" height="1.75em" aria-hidden="true">
+                    <use xlink:href="#geo-fill"></use>
+                </svg>
+                <div>
+                    <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Multi-Platform Notifications</h3>
+                    <p>Receive real-time alerts from all your connected apps in one unified inbox, so you never miss an update.</p>
+                </div>
+            </div>
+            <div class="col d-flex align-items-start"> <svg class="bi text-body-secondary flex-shrink-0 me-3"
+                    width="1.75em" height="1.75em" aria-hidden="true">
+                    <use xlink:href="#tools"></use>
+                </svg>
+                <div>
+                    <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Role-Based Access Control</h3>
+                    <p>Assign different permissions to team members, ensuring the right people have the right access.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<div class="working">
+    <div class="container px-4 py-5" id="featured-3">
+        <h2 class="pb-2 border-bottom">HOW IT WORKS</h2>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+            <div class="feature col">
+                <h3 class="fs-2 text-body-emphasis">Step 1:</h3>
+                <p> Connect Your Platforms</p>
+            </div>
+            <div class="feature col">
+                <h3 class="fs-2 text-body-emphasis">Step 2:</h3>
+                <p>Create Automations</p>
+            </div>
+            <div class="feature col">
+                <h3 class="fs-2 text-body-emphasis">Step 3:</h3>
+                <p>Enjoy seamless, hands-free workflows.                              </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="features-highlight">
+    <!-- Feature Highlight Section (inline CSS + small responsive style block) -->
+<section aria-label="Feature highlight" style="max-width:1100px;margin:32px auto;padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(22,28,37,0.08);background:#fff;">
+  <div style="display:flex;align-items:center;gap:28px;flex-wrap:wrap;">
+    <!-- Left: Screenshot / Image (uses inline SVG placeholder) -->
+    <div style="flex:1 1 420px;min-width:280px;max-width:540px;">
+      <!-- Inline SVG placeholder simulating a dashboard screenshot -->
+      <div style="border-radius:10px;overflow:hidden;border:1px solid rgba(0,0,0,0.06);background:linear-gradient(180deg,#f7fbff,#eef8ff);padding:18px;">
+        <svg width="100%" height="280" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dashboard screenshot placeholder" style="display:block;">
+          <rect width="100%" height="100%" fill="#f5f9ff"></rect>
+          <rect x="26" y="26" width="340" height="110" rx="8" fill="#e8f4ff"></rect>
+          <rect x="390" y="26" width="380" height="110" rx="8" fill="#eaf8f3"></rect>
+          <rect x="26" y="160" width="700" height="230" rx="8" fill="#fff"></rect>
+          <!-- small UI lines -->
+          <g fill="#e0e7ef" opacity="0.9">
+            <rect x="46" y="48" width="80" height="12" rx="3"></rect>
+            <rect x="140" y="48" width="140" height="12" rx="3"></rect>
+            <rect x="46" y="74" width="220" height="12" rx="3"></rect>
+            <rect x="410" y="48" width="120" height="12" rx="3"></rect>
+            <rect x="410" y="74" width="200" height="12" rx="3"></rect>
+            <rect x="46" y="190" width="620" height="14" rx="4"></rect>
+            <rect x="46" y="214" width="420" height="14" rx="4"></rect>
+            <rect x="46" y="238" width="560" height="14" rx="4"></rect>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Right: Headline, Subtext, CTA -->
+    <div style="flex:1 1 320px;min-width:240px;display:flex;flex-direction:column;justify-content:center;gap:14px;">
+      <h2 style="margin:0;font-size:28px;line-height:1.05;color:#0f1724;font-weight:700;font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;">
+        Your Workflow, Simplified
+      </h2>
+      <p style="margin:0;font-size:15px;color:#475569;max-width:520px;">
+        No more tab-switching or scattered data — everything is here.
+      </p>
+
+      <!-- CTA area -->
+      <div style="margin-top:8px;display:flex;gap:12px;align-items:center;">
+        <a href="/pricing" role="button" style="display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:600;background:#007bff;color:#fff;box-shadow:0 6px 14px rgba(0,123,255,0.18);border:1px solid rgba(0,0,0,0.04);">
+          Try It Free
+        </a>
+
+        <!-- subtle secondary info -->
+        <span style="font-size:13px;color:#6b7280;">No credit card required</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Minimal responsive tweak (keeps most styling inline; media query here for stacking) */
+  @media (max-width:720px){
+    section[aria-label="Feature highlight"] > div { gap:16px; }
+    section[aria-label="Feature highlight"] h2 { font-size:22px; }
+  }
+</style>
+
+</div>
+
+<div class="cta" style="padding-left: 85px; padding-right: 85px;">
+        <div
+        style="background-color:#f8f9fa; padding:20px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <span style="font-size:1.1rem; color:#333;">
+            Ready to simplify your workflow? 
+        </span>
+        <a href="/signup"
+            style="background-color:#007bff; color:white; padding:10px 20px; border-radius:6px; text-decoration:none; font-weight:500;">
+            Sign Up Free
+        </a>
+    </div>
+</div>
+{% endblock %}

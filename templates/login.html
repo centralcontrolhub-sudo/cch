@@ -1,0 +1,71 @@
+{% extends "base.html" %}}
+{% load static %}
+
+
+
+{% block header %}
+
+<div class="login">
+    <div style="text-align: center; margin: 40px 0;">
+        <h1 style="font-size: 2.5rem; color: #007BFF; margin-bottom: 10px;">Welcome Back!</h1>
+        <p style="font-size: 1.2rem; color: #555;">Log in to access your dashboard and automations.</p>
+    </div>
+</div>
+
+
+
+<div class="login-form">
+    {% if messages %}
+    {% for message in messages %}
+    <p style="color:red;">{{ message }}</p>
+    {% endfor %}
+    {% endif %}
+    <form style="max-width: 400px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px;" method="post"
+        action="{% url 'login' %}">
+        {% csrf_token %}
+        <label for="email" style="font-weight: 600; color: #333;">Email Address:</label>
+        <input id="email" type="email" name="email" required placeholder="Enter your email"
+            style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem;">
+
+        <label for="password" style="font-weight: 600; color: #333;">Password:</label>
+        <input id="password" type="password" name="password" required placeholder="Enter your password"
+            style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem;">
+
+        <div style="text-align: right;">
+            <a href="/forgot-password" style="color: #007BFF; text-decoration: none; font-size: 0.9rem;">Forgot
+                Password?</a>
+        </div>
+
+        <button type="submit" style="
+    background-color: #007BFF;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  " onmouseover="this.style.backgroundColor='#0056b3'" onmouseout="this.style.backgroundColor='#007BFF'">
+            Log In
+        </button>
+        {% if messages %}
+        {% for message in messages %}
+        <p style="color:red;">{{ message }}</p>
+        {% endfor %}
+        {% endif %}
+    </form>
+</div>
+
+
+
+
+
+
+<div class="signup-option">
+    <div style="text-align: center; margin-top: 20px; font-size: 1rem; color: #555;">
+        Don’t have an account?
+        <a href="/signup" style="color: #007BFF; text-decoration: none; font-weight: 600;">Sign Up</a>
+    </div>
+
+</div>
+{% endblock %}

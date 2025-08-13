@@ -1,0 +1,112 @@
+{% extends "base.html" %}}
+{% load static %}
+
+
+
+{% block header %}
+
+<div class="hero">
+    <div class="px-4 py-5 my-5 text-center">
+        <h1 class="display-5 fw-bold text-body-emphasis">Get in Touch</h1>
+        <div class="col-lg-6 mx-auto">
+            <p class="lead mb-4">Have questions? We’d love to hear from you.</p>
+
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Contact Options -->
+<section style="padding: 50px 20px; background-color: #f9f9f9;">
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; max-width: 1000px; margin: auto;">
+
+        <!-- General Inquiries -->
+        <div
+            style="flex: 1 1 300px; background-color: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); text-align: center;">
+            <div style="font-size: 2rem; margin-bottom: 10px;">📩</div>
+            <h3 style="margin-bottom: 10px;">General Inquiries</h3>
+            <p style="margin: 5px 0;">Email: <a href="mailto:centralcontrolhub@gmail.com"
+                    style="color: #4CAF50; text-decoration: none;">centralcontrolhub@gmail.com</a></p>
+            <p style="margin: 0; color: #666;">Response within 1–2 business days</p>
+        </div>
+
+        <!-- Sales & Partnerships -->
+        <div
+            style="flex: 1 1 300px; background-color: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); text-align: center;">
+            <div style="font-size: 2rem; margin-bottom: 10px;">💼</div>
+            <h3 style="margin-bottom: 10px;">Sales & Partnerships</h3>
+            <p style="margin: 5px 0;">Email: <a href="mailto:centralcontrolhub@gmail.com"
+                    style="color: #4CAF50; text-decoration: none;">centralcontrolhub@gmail.com</a></p>
+            <p style="margin: 0; color: #666;">Custom demos and enterprise quotes</p>
+        </div>
+
+        <!-- Technical Support -->
+        <div
+            style="flex: 1 1 300px; background-color: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); text-align: center;">
+            <div style="font-size: 2rem; margin-bottom: 10px;">🛠</div>
+            <h3 style="margin-bottom: 10px;">Technical Support</h3>
+            <p style="margin: 5px 0;">Email: <a href="mailto:centralcontrolhub@gmail.com"
+                    style="color: #4CAF50; text-decoration: none;">centralcontrolhub@gmail.com</a></p>
+            <p style="margin: 0; color: #666;">Priority support for Pro and Enterprise plans</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<!-- Contact Form Section -->
+<section style="padding: 50px 20px; background-color: #fff;">
+    <div
+        style="max-width: 600px; margin: auto; background: #f9f9f9; padding: 30px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+        <h2 style="text-align: center; margin-bottom: 20px;">Contact Us</h2>
+        <form action="/contact/" method="post" style="display: flex; flex-direction: column; gap: 15px;">
+            {% csrf_token %}
+            <input type="text" name="name" placeholder="Name" required
+                style="padding: 12px; border: 1px solid #ccc; border-radius: 5px;">
+            <input type="email" name="email" placeholder="Email" required
+                style="padding: 12px; border: 1px solid #ccc; border-radius: 5px;">
+            <input type="text" name="subject" placeholder="Subject"
+                style="padding: 12px; border: 1px solid #ccc; border-radius: 5px;">
+            <textarea name="desc" placeholder="Message" rows="5" required
+                style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; resize: vertical;"></textarea>
+            <button type="submit"
+                style="background-color: #4CAF50; color: white; padding: 12px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px;">
+                Send Message
+            </button>
+        </form>
+
+    </div>
+</section>
+
+
+
+
+<!-- Social Links & Final CTA -->
+<section style="padding: 40px 20px; background-color: #f5f5f5; text-align: center;">
+
+    <!-- Social Links -->
+    <p style="font-size: 18px; margin-bottom: 15px;">Follow us:</p>
+    <div style="display: flex; justify-content: center; gap: 20px; font-size: 24px;">
+        <!-- Social Links with Icons -->
+        <a href="https://linkedin.com" target="_blank" style="color:#0077B5; font-size:24px; margin:0 10px;">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" style="color:#1DA1F2; font-size:24px; margin:0 10px;">
+            <i class="fab fa-twitter"></i>
+
+        </a>
+        <a href="https://facebook.com" target="_blank" style="color:#1877F2; font-size:24px; margin:0 10px;">
+            <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://github.com" target="_blank" style="color:#333; font-size:24px; margin:0 10px;">
+            <i class="fab fa-github"></i>
+        </a>
+    </div>
+
+
+</section>
+
+{% endblock %}

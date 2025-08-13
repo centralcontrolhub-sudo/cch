@@ -1,0 +1,187 @@
+{% extends "base.html" %}}
+{% load static %}
+
+
+
+{% block header %}
+<div class="hero-section" style="padding-left: 85px; padding-right: 85px;">
+    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6"> <img src="{% static 'images/dashboard-hero-preview.jpeg' %}"
+                class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700" height="500" loading="lazy">
+        </div>
+        <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">One Dashboard. All Your Platforms. Zero Hassle.
+            </h1>
+            <p class="lead">Connect Slack, Google Drive, Trello, and more in one place...</p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start"> <a href="/dashboard"><button type="button"
+                    class="btn btn-primary btn-lg px-4 me-md-2">Dashboard</button> </a><a href="/login"><button type="button"
+                    class="btn btn-outline-secondary btn-lg px-4">Get Started Free</button></a> </div>
+        </div>
+    </div>
+</div>
+
+<div class="partner-logos">
+
+    <div class="container py-5">
+        <h4 class="text-center mb-4">Works with the tools you already use</h4>
+
+        <div id="logoCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+            <div class="carousel-inner text-center">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row justify-content-center g-4">
+                        <div class="col-4 col-md-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Slack_Icon.png" alt="Slack"
+                                class="img-fluid"
+                                style="max-height:80px;object-fit:contain;filter:grayscale(100%);transition:filter 0.3s ease;"
+                                onmouseover="this.style.filter='grayscale(0%)'"
+                                onmouseout="this.style.filter='grayscale(100%)'">
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Google_Drive_logo.png"
+                                alt="Google Drive" class="img-fluid"
+                                style="max-height:80px;object-fit:contain;filter:grayscale(100%);transition:filter 0.3s ease;"
+                                onmouseover="this.style.filter='grayscale(0%)'"
+                                onmouseout="this.style.filter='grayscale(100%)'">
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Trello-logo-white.svg"
+                                alt="Trello" class="img-fluid bg-primary p-2 rounded"
+                                style="max-height:80px;object-fit:contain;filter:grayscale(100%);transition:filter 0.3s ease;"
+                                onmouseover="this.style.filter='grayscale(0%)'"
+                                onmouseout="this.style.filter='grayscale(100%)'">
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Notion-logo.svg" alt="Notion"
+                                class="img-fluid"
+                                style="max-height:80px;object-fit:contain;filter:grayscale(100%);transition:filter 0.3s ease;"
+                                onmouseover="this.style.filter='grayscale(0%)'"
+                                onmouseout="this.style.filter='grayscale(100%)'">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center g-4">
+                        <div class="col-4 col-md-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg"
+                                alt="GitHub" class="img-fluid"
+                                style="max-height:80px;object-fit:contain;filter:grayscale(100%);transition:filter 0.3s ease;"
+                                onmouseover="this.style.filter='grayscale(0%)'"
+                                onmouseout="this.style.filter='grayscale(100%)'">
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Zoom_Communications_Logo.svg"
+                                alt="Zoom" class="img-fluid"
+                                style="max-height:80px;object-fit:contain;filter:grayscale(100%);transition:filter 0.3s ease;"
+                                onmouseover="this.style.filter='grayscale(0%)'"
+                                onmouseout="this.style.filter='grayscale(100%)'">
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Asana_logo.svg" alt="Asana"
+                                class="img-fluid"
+                                style="max-height:80px;object-fit:contain;filter:grayscale(100%);transition:filter 0.3s ease;"
+                                onmouseover="this.style.filter='grayscale(0%)'"
+                                onmouseout="this.style.filter='grayscale(100%)'">
+                        </div>
+                        <div class="col-4 col-md-2">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Microsoft_Office_logo_%282013%E2%80%932019%29.svg"
+                                alt="Microsoft Office" class="img-fluid"
+                                style="max-height:80px;object-fit:contain;filter:grayscale(100%);transition:filter 0.3s ease;"
+                                onmouseover="this.style.filter='grayscale(0%)'"
+                                onmouseout="this.style.filter='grayscale(100%)'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#logoCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#logoCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="features">
+    <div class="container px-4 py-5" id="featured-3">
+        <h2 class="pb-2 border-bottom">KEY FEATURES</h2>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+            <div class="feature col">
+
+                <h3 class="fs-2 text-body-emphasis">Unified Dashboard Manage all tools in one place. </h3>
+                <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with another sentence
+                    and probably just keep going until we run out of words.</p>
+            </div>
+            <div class="feature col">
+
+                <h3 class="fs-2 text-body-emphasis">Smart Automations Smart Automations & actions.</h3>
+                <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with another sentence
+                    and probably just keep going until we run out of words.</p> 
+            </div>
+            <div class="feature col">
+
+                <h3 class="fs-2 text-body-emphasis">AI Insights Get smart suggestions from your data.</h3>
+                <p>Paragraph of text beneath the heading to explain the heading. We'll add onto it with another sentence
+                    and probably just keep going until we run out of words.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="working">
+    <div class="container px-4 py-5" id="featured-3">
+        <h2 class="pb-2 border-bottom">HOW IT WORKS</h2>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+            <div class="feature col">
+                <h3 class="fs-2 text-body-emphasis">Step 1:</h3>
+                <p> Connect Platforms Link accounts with clicks.</p>
+            </div>
+            <div class="feature col">
+                <h3 class="fs-2 text-body-emphasis">Step 2:</h3>
+                <p>Set Automation Rules Choose triggers & actions </p>
+            </div>
+            <div class="feature col">
+                <h3 class="fs-2 text-body-emphasis">Step 3:</h3>
+                <p>Watch It Run Automations happen</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="pricing-teaser" style="padding-left: 85px; padding-right: 85px;">
+    <div
+        style="background-color:#f8f9fa; padding:20px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <span style="font-size:1.1rem; color:#333;">
+            Start free, upgrade when you need more power.
+        </span>
+        <a href="/pricing"
+            style="background-color:#007bff; color:white; padding:10px 20px; border-radius:6px; text-decoration:none; font-weight:500;">
+            View Plans
+        </a>
+    </div>
+
+</div>
+<br>
+
+<div class="cta" style="padding-left: 85px; padding-right: 85px;">
+        <div
+        style="background-color:#f8f9fa; padding:20px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <span style="font-size:1.1rem; color:#333;">
+            Ready to simplify your workflow? 
+        </span>
+        <a href="/signup"
+            style="background-color:#007bff; color:white; padding:10px 20px; border-radius:6px; text-decoration:none; font-weight:500;">
+            Sign Up Free
+        </a>
+    </div>
+</div>
+{% endblock %}
